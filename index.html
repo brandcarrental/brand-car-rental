@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,27 +6,89 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Brand Car Rental | Premium Car Hire</title>
 <meta name="description" content="Rent your perfect car with Brand Car Rental. Browse our fleet and request a booking.">
+
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--gold:#d4af65;--black:#101010;--panel:#1b1b1b}
 body{background:var(--black);color:white;font-family:Arial,sans-serif;line-height:1.6}
 a{text-decoration:none;color:inherit}
-header{padding:18px 7%;display:flex;justify-content:space-between;align-items:center;background:#080808;border-bottom:1px solid #333;position:sticky;top:0;z-index:5}
+
+.welcome-bar{
+background:#080808;
+text-align:center;
+padding:12px 10px;
+border-bottom:1px solid var(--gold);
+color:var(--gold);
+font-size:14px;
+font-weight:bold;
+letter-spacing:2px
+}
+.welcome-bar span{margin:0 8px}
+
+header{
+padding:18px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#080808;
+border-bottom:1px solid #333;
+position:sticky;
+top:0;
+z-index:5;
+flex-wrap:wrap;
+gap:12px
+}
 .logo{color:var(--gold);font-size:23px;font-weight:bold;letter-spacing:3px}
 .logo small{display:block;color:white;font-size:10px;letter-spacing:5px}
 nav{display:flex;gap:20px;font-size:13px}
 nav a:hover{color:var(--gold)}
-.btn{display:inline-block;background:var(--gold);color:#111;padding:12px 22px;border:0;border-radius:4px;font-weight:bold;cursor:pointer}
-.hero{min-height:550px;padding:90px 8%;display:flex;align-items:center;background:linear-gradient(90deg,#000e,#0005),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85') center/cover}
+
+.languages{display:flex;gap:6px}
+.languages button{
+background:#222;
+color:white;
+border:1px solid #555;
+padding:7px 11px;
+border-radius:4px;
+cursor:pointer;
+font-weight:bold;
+font-size:12px
+}
+.languages button.active,
+.languages button:hover{
+background:var(--gold);
+color:#111;
+border-color:var(--gold)
+}
+
+.btn{
+display:inline-block;
+background:var(--gold);
+color:#111;
+padding:12px 22px;
+border:0;
+border-radius:4px;
+font-weight:bold;
+cursor:pointer
+}
+.hero{
+min-height:550px;
+padding:90px 8%;
+display:flex;
+align-items:center;
+background:linear-gradient(90deg,#000e,#0005),url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=1800&q=85') center/cover
+}
 .hero div{max-width:600px}
 .gold{color:var(--gold)}
 .eyebrow{letter-spacing:4px;color:var(--gold);font-size:12px;font-weight:bold}
 h1{font-size:clamp(42px,7vw,72px);line-height:1.1;margin:20px 0}
 .hero p{color:#ddd;margin-bottom:25px}
+
 section{padding:75px 7%}
 .heading{text-align:center;margin-bottom:38px}
 .heading h2{font-size:34px;margin:10px 0}
 .heading p,.muted{color:#aaa}
+
 .cars{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .car{background:var(--panel);border:1px solid #333;border-radius:8px;overflow:hidden}
 .car img{width:100%;height:210px;object-fit:cover}
@@ -35,200 +97,615 @@ section{padding:75px 7%}
 .car-info p{font-size:13px;color:#aaa;margin:8px 0}
 .price{color:var(--gold);font-size:24px;font-weight:bold}
 .car-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:15px}
+
 .features{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .feature{text-align:center;background:var(--panel);padding:28px;border-radius:8px}
 .feature strong{color:var(--gold);font-size:27px}
 .feature h3{margin:10px}
 .feature p{font-size:13px;color:#aaa}
+
 .about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
 .about img{width:100%;border-radius:8px}
 .about p{color:#aaa;margin:18px 0}
-.booking{max-width:760px;margin:auto;padding:28px;background:var(--panel);border:1px solid #444;border-radius:8px}
+
+.booking{
+max-width:760px;
+margin:auto;
+padding:28px;
+background:var(--panel);
+border:1px solid #444;
+border-radius:8px
+}
 form{display:grid;grid-template-columns:1fr 1fr;gap:17px}
 .field{display:flex;flex-direction:column;gap:7px}
 .full{grid-column:1/-1}
 label{color:var(--gold);font-size:13px}
-input,select,textarea{padding:13px;background:#292929;color:white;border:1px solid #555;border-radius:4px;width:100%;font:inherit}
+input,select,textarea{
+padding:13px;
+background:#292929;
+color:white;
+border:1px solid #555;
+border-radius:4px;
+width:100%;
+font:inherit
+}
 textarea{min-height:85px}
 form button{grid-column:1/-1}
-footer{text-align:center;padding:35px;background:#080808;border-top:1px solid #333}
+
+footer{
+text-align:center;
+padding:35px;
+background:#080808;
+border-top:1px solid #333
+}
 footer p{color:#aaa;font-size:13px;margin-top:8px}
-.whatsapp{position:fixed;bottom:20px;right:18px;background:#25d366;color:white;padding:14px 20px;border-radius:30px;font-weight:bold;z-index:10}
-@media(max-width:800px){.cars{grid-template-columns:repeat(2,1fr)}.about{grid-template-columns:1fr}}
-@media(max-width:580px){header{flex-wrap:wrap;gap:12px;padding:14px 5%}nav{width:100%;justify-content:space-between;gap:5px;font-size:11px}.hero{min-height:450px;padding:60px 6%}section{padding:55px 5%}.cars,.features{grid-template-columns:1fr}form{grid-template-columns:1fr}.full,form button{grid-column:1}.booking{padding:18px}}
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:18px;
+background:#25d366;
+color:white;
+padding:14px 20px;
+border-radius:30px;
+font-weight:bold;
+z-index:10
+}
+
+@media(max-width:800px){
+.cars{grid-template-columns:repeat(2,1fr)}
+.about{grid-template-columns:1fr}
+}
+@media(max-width:580px){
+header{padding:14px 5%}
+nav{width:100%;justify-content:space-between;gap:5px;font-size:11px}
+.hero{min-height:450px;padding:60px 6%}
+section{padding:55px 5%}
+.cars,.features{grid-template-columns:1fr}
+form{grid-template-columns:1fr}
+.full,form button{grid-column:1}
+.booking{padding:18px}
+.welcome-bar{font-size:11px;letter-spacing:1px}
+.languages{margin:auto}
+}
 </style>
 </head>
+
 <body>
+
+<div class="welcome-bar">
+<span>WELCOME</span> •
+<span>WELKOM</span> •
+<span>BIENVENIDOS</span>
+</div>
+
 <header>
 <a href="#home" class="logo">BRAND<small>CAR RENTAL</small></a>
+
 <nav>
-<a href="#home">Home</a>
-<a href="#cars">Our Cars</a>
-<a href="#about">About</a>
-<a href="#booking">Booking</a>
+<a href="#home" data-i18n="home">Home</a>
+<a href="#cars" data-i18n="ourCars">Our Cars</a>
+<a href="#about" data-i18n="about">About</a>
+<a href="#booking" data-i18n="booking">Booking</a>
 </nav>
+
+<div class="languages">
+<button type="button" data-lang="en" class="active">EN</button>
+<button type="button" data-lang="nl">NL</button>
+<button type="button" data-lang="es">ES</button>
+</div>
 </header>
 
 <main>
+
 <section class="hero" id="home">
 <div>
-<div class="eyebrow">WELCOME TO BRAND CAR RENTAL</div>
-<h1>YOUR JOURNEY.<br><span class="gold">YOUR STYLE.</span></h1>
-<p>Experience comfort, freedom and convenience. Find the perfect vehicle for your next journey.</p>
-<a href="#cars" class="btn">EXPLORE OUR CARS</a>
+<div class="eyebrow" data-i18n="welcome">WELCOME TO BRAND CAR RENTAL</div>
+<h1 data-i18n="heroTitle">YOUR JOURNEY.<br><span class="gold">YOUR STYLE.</span></h1>
+<p data-i18n="heroText">Experience comfort, freedom and convenience. Find the perfect vehicle for your next journey.</p>
+<a href="#cars" class="btn" data-i18n="explore">EXPLORE OUR CARS</a>
 </div>
 </section>
 
 <section id="cars">
 <div class="heading">
-<div class="eyebrow">OUR COLLECTION</div>
-<h2>Explore Our <span class="gold">Fleet</span></h2>
-<p>Choose a vehicle that suits your journey.</p>
+<div class="eyebrow" data-i18n="collection">OUR COLLECTION</div>
+<h2><span data-i18n="exploreOur">Explore Our</span> <span class="gold" data-i18n="fleet">Fleet</span></h2>
+<p data-i18n="chooseVehicle">Choose a vehicle that suits your journey.</p>
 </div>
 <div class="cars" id="carList"></div>
 </section>
 
 <section>
 <div class="heading">
-<div class="eyebrow">THE BRAND EXPERIENCE</div>
-<h2>Why Choose <span class="gold">Us?</span></h2>
+<div class="eyebrow" data-i18n="experience">THE BRAND EXPERIENCE</div>
+<h2><span data-i18n="whyChoose">Why Choose</span> <span class="gold" data-i18n="us">Us?</span></h2>
 </div>
+
 <div class="features">
-<div class="feature"><strong>✦</strong><h3>Quality Cars</h3><p>Comfortable vehicles for your journeys.</p></div>
-<div class="feature"><strong>◆</strong><h3>Easy Booking</h3><p>Simple reservations through WhatsApp.</p></div>
-<div class="feature"><strong>★</strong><h3>Personal Service</h3><p>We help you find the right vehicle.</p></div>
+<div class="feature">
+<strong>✦</strong>
+<h3 data-i18n="quality">Quality Cars</h3>
+<p data-i18n="qualityText">Comfortable vehicles for your journeys.</p>
+</div>
+
+<div class="feature">
+<strong>◆</strong>
+<h3 data-i18n="easyBooking">Easy Booking</h3>
+<p data-i18n="easyBookingText">Simple reservations through WhatsApp.</p>
+</div>
+
+<div class="feature">
+<strong>★</strong>
+<h3 data-i18n="personalService">Personal Service</h3>
+<p data-i18n="personalServiceText">We help you find the right vehicle.</p>
+</div>
 </div>
 </section>
 
 <section class="about" id="about">
 <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1000&q=85" alt="Luxury car">
+
 <div>
-<div class="eyebrow">ABOUT US</div>
-<h2>Drive with <span class="gold">Confidence.</span></h2>
-<p>At Brand Car Rental, we make renting a vehicle simple. Whether you need a car for business, vacation or everyday travel, we want to help you find the right ride.</p>
-<a href="#booking" class="btn">CONTACT US</a>
+<div class="eyebrow" data-i18n="aboutUs">ABOUT US</div>
+<h2><span data-i18n="driveWith">Drive with</span> <span class="gold" data-i18n="confidence">Confidence.</span></h2>
+<p data-i18n="aboutText">At Brand Car Rental, we make renting a vehicle simple. Whether you need a car for business, vacation or everyday travel, we want to help you find the right ride.</p>
+<a href="#booking" class="btn" data-i18n="contact">CONTACT US</a>
 </div>
 </section>
 
 <section id="booking">
 <div class="heading">
-<div class="eyebrow">RESERVE YOUR RIDE</div>
-<h2>Request a <span class="gold">Booking</span></h2>
-<p>Send us your details and we'll confirm availability personally.</p>
+<div class="eyebrow" data-i18n="reserve">RESERVE YOUR RIDE</div>
+<h2><span data-i18n="request">Request a</span> <span class="gold" data-i18n="bookingWord">Booking</span></h2>
+<p data-i18n="bookingIntro">Send us your details and we'll confirm availability personally.</p>
 </div>
+
 <div class="booking">
 <form id="bookingForm">
-<div class="field"><label>Full Name *</label><input id="customer" required placeholder="Your full name"></div>
-<div class="field"><label>Phone Number *</label><input id="phone" required type="tel" placeholder="Your phone number"></div>
-<div class="field"><label>Choose a Car *</label><select id="car" required><option value="">Select a car</option></select></div>
-<div class="field"><label>Pickup Date *</label><input id="pickup" type="date" required></div>
-<div class="field"><label>Return Date *</label><input id="return" type="date" required></div>
-<div class="field"><label>Pickup Location</label><input id="location" placeholder="Preferred location"></div>
-<div class="field full"><label>Additional Information</label><textarea id="notes" placeholder="Any special requests?"></textarea></div>
-<button class="btn" type="submit">SEND BOOKING REQUEST ON WHATSAPP</button>
+
+<div class="field">
+<label data-i18n="fullName">Full Name *</label>
+<input id="customer" required data-placeholder="namePlaceholder" placeholder="Your full name">
+</div>
+
+<div class="field">
+<label data-i18n="phone">Phone Number *</label>
+<input id="phone" required type="tel" data-placeholder="phonePlaceholder" placeholder="Your phone number">
+</div>
+
+<div class="field">
+<label data-i18n="chooseCar">Choose a Car *</label>
+<select id="car" required></select>
+</div>
+
+<div class="field">
+<label data-i18n="pickupDate">Pickup Date *</label>
+<input id="pickup" type="date" required>
+</div>
+
+<div class="field">
+<label data-i18n="returnDate">Return Date *</label>
+<input id="return" type="date" required>
+</div>
+
+<div class="field">
+<label data-i18n="pickupLocation">Pickup Location</label>
+<input id="location" data-placeholder="locationPlaceholder" placeholder="Preferred location">
+</div>
+
+<div class="field full">
+<label data-i18n="additionalInfo">Additional Information</label>
+<textarea id="notes" data-placeholder="notesPlaceholder" placeholder="Any special requests?"></textarea>
+</div>
+
+<button class="btn" type="submit" data-i18n="sendBooking">SEND BOOKING REQUEST ON WHATSAPP</button>
 </form>
 </div>
 </section>
+
 <section style="text-align:center">
-<div class="eyebrow">NEED HELP?</div>
-<h2 style="margin:12px">Let's Talk About Your <span class="gold">Next Ride.</span></h2>
-<a class="btn" href="#" onclick="contactUs(event)">CHAT WITH US ON WHATSAPP</a>
+<div class="eyebrow" data-i18n="needHelp">NEED HELP?</div>
+<h2 style="margin:12px">
+<span data-i18n="talkAbout">Let's Talk About Your</span>
+<span class="gold" data-i18n="nextRide">Next Ride.</span>
+</h2>
+<a class="btn" href="#" onclick="contactUs(event)" data-i18n="chatWhatsApp">CHAT WITH US ON WHATSAPP</a>
 </section>
+
 </main>
+
 <footer>
 <div class="logo">BRAND<small>CAR RENTAL</small></div>
-<p>Drive in comfort. Arrive in style.</p>
-<p>© <span id="year"></span> Brand Car Rental. All rights reserved.</p>
+<p data-i18n="footerText">Drive in comfort. Arrive in style.</p>
+<p>© <span id="year"></span> Brand Car Rental. <span data-i18n="rights">All rights reserved.</span></p>
 </footer>
-<a class="whatsapp" href="#" onclick="contactUs(event)">WhatsApp</a>
+
+<a class="whatsapp" href="#" onclick="contactUs(event)" data-i18n="whatsapp">WhatsApp</a>
 
 <script>
-// REPLACE THIS WITH YOUR WHATSAPP NUMBER.
-// Use country code and number, without + or spaces.
+
+// ENTER YOUR WHATSAPP NUMBER BELOW.
 // Suriname country code: 597
+// Use your actual number without + or spaces.
+
 const WHATSAPP_NUMBER = "597XXXXXXXX";
 
-// SAMPLE CARS AND PRICES: replace with your actual fleet.
+const translations = {
 
+en: {
+home:"Home",
+ourCars:"Our Cars",
+about:"About",
+booking:"Booking",
+welcome:"WELCOME TO BRAND CAR RENTAL",
+heroTitle:'YOUR JOURNEY.<br><span class="gold">YOUR STYLE.</span>',
+heroText:"Experience comfort, freedom and convenience. Find the perfect vehicle for your next journey.",
+explore:"EXPLORE OUR CARS",
+collection:"OUR COLLECTION",
+exploreOur:"Explore Our",
+fleet:"Fleet",
+chooseVehicle:"Choose a vehicle that suits your journey.",
+experience:"THE BRAND EXPERIENCE",
+whyChoose:"Why Choose",
+us:"Us?",
+quality:"Quality Cars",
+qualityText:"Comfortable vehicles for your journeys.",
+easyBooking:"Easy Booking",
+easyBookingText:"Simple reservations through WhatsApp.",
+personalService:"Personal Service",
+personalServiceText:"We help you find the right vehicle.",
+aboutUs:"ABOUT US",
+driveWith:"Drive with",
+confidence:"Confidence.",
+aboutText:"At Brand Car Rental, we make renting a vehicle simple. Whether you need a car for business, vacation or everyday travel, we want to help you find the right ride.",
+contact:"CONTACT US",
+reserve:"RESERVE YOUR RIDE",
+request:"Request a",
+bookingWord:"Booking",
+bookingIntro:"Send us your details and we'll confirm availability personally.",
+fullName:"Full Name *",
+phone:"Phone Number *",
+chooseCar:"Choose a Car *",
+pickupDate:"Pickup Date *",
+returnDate:"Return Date *",
+pickupLocation:"Pickup Location",
+additionalInfo:"Additional Information",
+sendBooking:"SEND BOOKING REQUEST ON WHATSAPP",
+needHelp:"NEED HELP?",
+talkAbout:"Let's Talk About Your",
+nextRide:"Next Ride.",
+chatWhatsApp:"CHAT WITH US ON WHATSAPP",
+footerText:"Drive in comfort. Arrive in style.",
+rights:"All rights reserved.",
+whatsapp:"WhatsApp",
+namePlaceholder:"Your full name",
+phonePlaceholder:"Your phone number",
+locationPlaceholder:"Preferred location",
+notesPlaceholder:"Any special requests?",
+selectCar:"Select a car",
+perDay:"/ day",
+availability:"Confirm availability",
+bookNow:"Book Now",
+vitzDetails:"Compact • Automatic • 5 Seats",
+hybridDetails:"Hybrid • Automatic • 5 Seats",
+voxyDetails:"Family Minivan • Automatic • 7 Seats",
+invalidDate:"Please select a return date after the pickup date.",
+numberMissing:"The WhatsApp number has not been configured yet. Please contact the rental company directly.",
+whatsappGreeting:"Hello Brand Car Rental! I would like information about renting a car.",
+bookingGreeting:"Hello Brand Car Rental! I would like to request a booking.",
+nameLabel:"Name",
+phoneLabel:"Phone",
+carLabel:"Car",
+pickupLabel:"Pickup",
+returnLabel:"Return",
+locationLabel:"Location",
+notesLabel:"Notes",
+confirmAvailability:"Please confirm availability and final price."
+},
+
+nl: {
+home:"Home",
+ourCars:"Onze Auto's",
+about:"Over Ons",
+booking:"Reserveren",
+welcome:"WELKOM BIJ BRAND CAR RENTAL",
+heroTitle:'JOUW REIS.<br><span class="gold">JOUW STIJL.</span>',
+heroText:"Ervaar comfort, vrijheid en gemak. Vind de perfecte auto voor je volgende reis.",
+explore:"BEKIJK ONZE AUTO'S",
+collection:"ONZE COLLECTIE",
+exploreOur:"Ontdek ons",
+fleet:"Wagenpark",
+chooseVehicle:"Kies een auto die bij jouw reis past.",
+experience:"DE BRAND ERVARING",
+whyChoose:"Waarom kiezen voor",
+us:"Ons?",
+quality:"Kwaliteitsauto's",
+qualityText:"Comfortabele auto's voor jouw reizen.",
+easyBooking:"Eenvoudig reserveren",
+easyBookingText:"Eenvoudig reserveren via WhatsApp.",
+personalService:"Persoonlijke service",
+personalServiceText:"Wij helpen je de juiste auto te vinden.",
+aboutUs:"OVER ONS",
+driveWith:"Rijd met",
+confidence:"Vertrouwen.",
+aboutText:"Bij Brand Car Rental maken we het huren van een auto eenvoudig. Of je nu een auto nodig hebt voor zaken, vakantie of dagelijks gebruik, wij helpen je de juiste auto te vinden.",
+contact:"NEEM CONTACT OP",
+reserve:"RESERVEER JE AUTO",
+request:"Vraag een",
+bookingWord:"Reservering aan",
+bookingIntro:"Stuur ons je gegevens en wij bevestigen persoonlijk de beschikbaarheid.",
+fullName:"Volledige naam *",
+phone:"Telefoonnummer *",
+chooseCar:"Kies een auto *",
+pickupDate:"Ophaaldatum *",
+returnDate:"Inleverdatum *",
+pickupLocation:"Ophaallocatie",
+additionalInfo:"Aanvullende informatie",
+sendBooking:"VERSTUUR RESERVERING VIA WHATSAPP",
+needHelp:"HULP NODIG?",
+talkAbout:"Laten we praten over je",
+nextRide:"Volgende rit.",
+chatWhatsApp:"CHAT MET ONS VIA WHATSAPP",
+footerText:"Rijd comfortabel. Kom aan in stijl.",
+rights:"Alle rechten voorbehouden.",
+whatsapp:"WhatsApp",
+namePlaceholder:"Je volledige naam",
+phonePlaceholder:"Je telefoonnummer",
+locationPlaceholder:"Gewenste locatie",
+notesPlaceholder:"Speciale verzoeken?",
+selectCar:"Kies een auto",
+perDay:"/ dag",
+availability:"Beschikbaarheid controleren",
+bookNow:"Reserveer",
+vitzDetails:"Compact • Automatisch • 5 zitplaatsen",
+hybridDetails:"Hybride • Automatisch • 5 zitplaatsen",
+voxyDetails:"Gezinsminivan • Automatisch • 7 zitplaatsen",
+invalidDate:"Kies een inleverdatum na de ophaaldatum.",
+numberMissing:"Het WhatsApp-nummer is nog niet ingesteld. Neem rechtstreeks contact op met het verhuurbedrijf.",
+whatsappGreeting:"Hallo Brand Car Rental! Ik wil graag informatie over het huren van een auto.",
+bookingGreeting:"Hallo Brand Car Rental! Ik wil graag een reservering aanvragen.",
+nameLabel:"Naam",
+phoneLabel:"Telefoon",
+carLabel:"Auto",
+pickupLabel:"Ophalen",
+returnLabel:"Inleveren",
+locationLabel:"Locatie",
+notesLabel:"Opmerkingen",
+confirmAvailability:"Bevestig alstublieft de beschikbaarheid en de definitieve prijs."
+},
+
+es: {
+home:"Inicio",
+ourCars:"Nuestros Autos",
+about:"Nosotros",
+booking:"Reservar",
+welcome:"BIENVENIDO A BRAND CAR RENTAL",
+heroTitle:'TU VIAJE.<br><span class="gold">TU ESTILO.</span>',
+heroText:"Disfruta de comodidad, libertad y conveniencia. Encuentra el vehículo perfecto para tu próximo viaje.",
+explore:"EXPLORA NUESTROS AUTOS",
+collection:"NUESTRA COLECCIÓN",
+exploreOur:"Explora nuestra",
+fleet:"Flota",
+chooseVehicle:"Elige un vehículo que se adapte a tu viaje.",
+experience:"LA EXPERIENCIA BRAND",
+whyChoose:"¿Por qué elegirnos?",
+us:"",
+quality:"Autos de calidad",
+qualityText:"Vehículos cómodos para tus viajes.",
+easyBooking:"Reserva fácil",
+easyBookingText:"Reservas sencillas a través de WhatsApp.",
+personalService:"Servicio personalizado",
+personalServiceText:"Te ayudamos a encontrar el vehículo adecuado.",
+aboutUs:"SOBRE NOSOTROS",
+driveWith:"Conduce con",
+confidence:"Confianza.",
+aboutText:"En Brand Car Rental hacemos que alquilar un vehículo sea sencillo. Ya sea que necesites un auto para negocios, vacaciones o uso diario, queremos ayudarte a encontrar el vehículo ideal.",
+contact:"CONTÁCTANOS",
+reserve:"RESERVA TU VEHÍCULO",
+request:"Solicita una",
+bookingWord:"Reserva",
+bookingIntro:"Envíanos tus datos y confirmaremos personalmente la disponibilidad.",
+fullName:"Nombre completo *",
+phone:"Número de teléfono *",
+chooseCar:"Elige un auto *",
+pickupDate:"Fecha de recogida *",
+returnDate:"Fecha de devolución *",
+pickupLocation:"Lugar de recogida",
+additionalInfo:"Información adicional",
+sendBooking:"ENVIAR SOLICITUD POR WHATSAPP",
+needHelp:"¿NECESITAS AYUDA?",
+talkAbout:"Hablemos de tu",
+nextRide:"Próximo viaje.",
+chatWhatsApp:"CHATEA CON NOSOTROS POR WHATSAPP",
+footerText:"Conduce con comodidad. Llega con estilo.",
+rights:"Todos los derechos reservados.",
+whatsapp:"WhatsApp",
+namePlaceholder:"Tu nombre completo",
+phonePlaceholder:"Tu número de teléfono",
+locationPlaceholder:"Lugar preferido",
+notesPlaceholder:"¿Alguna solicitud especial?",
+selectCar:"Selecciona un auto",
+perDay:"/ día",
+availability:"Consultar disponibilidad",
+bookNow:"Reservar",
+vitzDetails:"Compacto • Automático • 5 plazas",
+hybridDetails:"Híbrido • Automático • 5 plazas",
+voxyDetails:"Miniván familiar • Automático • 7 plazas",
+invalidDate:"Selecciona una fecha de devolución posterior a la fecha de recogida.",
+numberMissing:"El número de WhatsApp aún no está configurado. Contacta directamente con la empresa de alquiler.",
+whatsappGreeting:"¡Hola Brand Car Rental! Me gustaría recibir información sobre el alquiler de un auto.",
+bookingGreeting:"¡Hola Brand Car Rental! Me gustaría solicitar una reserva.",
+nameLabel:"Nombre",
+phoneLabel:"Teléfono",
+carLabel:"Auto",
+pickupLabel:"Recogida",
+returnLabel:"Devolución",
+locationLabel:"Lugar",
+notesLabel:"Notas",
+confirmAvailability:"Por favor, confirma la disponibilidad y el precio final."
+}
+
+};
 
 const cars = [
 {
-    name:"Toyota Vitz",
-    price:30,
-    details:"Compact • Automatic • 5 Seats",
-    image:"./Vitz.webp"
+name:"Toyota Vitz",
+price:30,
+detailsKey:"vitzDetails",
+image:"./Vitz.webp"
 },
 {
-    name:"Toyota Vitz Hybrid",
-    price:35,
-    details:"Hybrid • Automatic • 5 Seats",
-    image:"./Vitz-Hybrid.webp"
+name:"Toyota Vitz Hybrid",
+price:35,
+detailsKey:"hybridDetails",
+image:"./Vitz-Hybrid.webp"
 },
 {
-    name:"Toyota Voxy",
-    price:50,
-    details:"Family Minivan • Automatic • 7 Seats",
-    image:"./Toyota-Voxy.webp"
+name:"Toyota Voxy",
+price:50,
+detailsKey:"voxyDetails",
+image:"./Toyota-Voxy.webp"
 }
 ];
 
+let currentLanguage = localStorage.getItem("brandLanguage") || "en";
 
+const carList = document.getElementById("carList");
+const carSelect = document.getElementById("car");
 
-const carList=document.getElementById("carList");
-const carSelect=document.getElementById("car");
+function renderCars(){
+const t = translations[currentLanguage];
+
+carList.innerHTML = "";
 
 cars.forEach((c,i)=>{
-carList.innerHTML+=`<article class="car">
+carList.innerHTML += `
+<article class="car">
 <img src="${c.image}" alt="${c.name}" loading="lazy">
-<div class="car-info"><h3>${c.name}</h3><p>${c.details}</p>
-<div class="price">$${c.price} <small style="font-size:12px;color:#aaa">/ day</small></div>
-<div class="car-bottom"><small class="muted">Confirm availability</small><button class="btn" onclick="selectCar(${i})">Book Now</button></div>
-</div></article>`;
-carSelect.innerHTML+=`<option value="${c.name}">${c.name} — $${c.price}/day</option>`;
+<div class="car-info">
+<h3>${c.name}</h3>
+<p>${t[c.detailsKey]}</p>
+<div class="price">$${c.price} <small style="font-size:12px;color:#aaa">${t.perDay}</small></div>
+<div class="car-bottom">
+<small class="muted">${t.availability}</small>
+<button class="btn" onclick="selectCar(${i})">${t.bookNow}</button>
+</div>
+</div>
+</article>`;
+});
+
+carSelect.innerHTML = `<option value="">${t.selectCar}</option>`;
+
+cars.forEach(c=>{
+carSelect.innerHTML += `<option value="${c.name}">${c.name} — $${c.price}${t.perDay}</option>`;
+});
+}
+
+function setLanguage(language){
+
+if(!translations[language]) return;
+
+currentLanguage = language;
+localStorage.setItem("brandLanguage",language);
+
+document.documentElement.lang = language;
+
+const t = translations[language];
+
+document.querySelectorAll("[data-i18n]").forEach(element=>{
+const key = element.getAttribute("data-i18n");
+if(t[key] !== undefined){
+element.innerHTML = t[key];
+}
+});
+
+document.querySelectorAll("[data-placeholder]").forEach(element=>{
+const key = element.getAttribute("data-placeholder");
+if(t[key] !== undefined){
+element.placeholder = t[key];
+}
+});
+
+document.querySelectorAll("[data-lang]").forEach(button=>{
+button.classList.toggle("active",button.dataset.lang === language);
+});
+
+renderCars();
+}
+
+document.querySelectorAll("[data-lang]").forEach(button=>{
+button.addEventListener("click",()=>{
+setLanguage(button.dataset.lang);
+});
 });
 
 function selectCar(i){
-carSelect.value=cars[i].name;
+carSelect.value = cars[i].name;
 document.getElementById("booking").scrollIntoView({behavior:"smooth"});
 }
 
 function sendWhatsApp(message){
+const t = translations[currentLanguage];
+
 if(WHATSAPP_NUMBER.includes("X")){
-alert("The WhatsApp number has not been configured yet. Please contact the rental company directly.");
+alert(t.numberMissing);
 return;
 }
-window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank");
+
+window.open(
+"https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),
+"_blank"
+);
 }
 
 function contactUs(e){
 e.preventDefault();
-sendWhatsApp("Hello Brand Car Rental! I would like information about renting a car.");
+sendWhatsApp(translations[currentLanguage].whatsappGreeting);
 }
 
 document.getElementById("bookingForm").addEventListener("submit",function(e){
+
 e.preventDefault();
-const pickup=document.getElementById("pickup").value;
-const returnDate=document.getElementById("return").value;
-if(returnDate<=pickup){alert("Please select a return date after the pickup date.");return;}
-const message="Hello Brand Car Rental! I would like to request a booking.\n\n"+
-"Name: "+document.getElementById("customer").value+"\n"+
-"Phone: "+document.getElementById("phone").value+"\n"+
-"Car: "+carSelect.value+"\n"+
-"Pickup: "+pickup+"\n"+
-"Return: "+returnDate+"\n"+
-"Location: "+document.getElementById("location").value+"\n"+
-"Notes: "+document.getElementById("notes").value+
-"\n\nPlease confirm availability and final price.";
+
+const t = translations[currentLanguage];
+
+const pickup = document.getElementById("pickup").value;
+const returnDate = document.getElementById("return").value;
+
+if(returnDate <= pickup){
+alert(t.invalidDate);
+return;
+}
+
+const message =
+t.bookingGreeting+"\n\n"+
+t.nameLabel+": "+document.getElementById("customer").value+"\n"+
+t.phoneLabel+": "+document.getElementById("phone").value+"\n"+
+t.carLabel+": "+carSelect.value+"\n"+
+t.pickupLabel+": "+pickup+"\n"+
+t.returnLabel+": "+returnDate+"\n"+
+t.locationLabel+": "+document.getElementById("location").value+"\n"+
+t.notesLabel+": "+document.getElementById("notes").value+
+"\n\n"+t.confirmAvailability;
+
 sendWhatsApp(message);
 });
 
-document.getElementById("year").textContent=new Date().getFullYear();
-const today=new Date().toISOString().split("T")[0];
-document.getElementById("pickup").min=today;
-document.getElementById("return").min=today;
+document.getElementById("year").textContent = new Date().getFullYear();
+
+const today = new Date().toISOString().split("T")[0];
+
+document.getElementById("pickup").min = today;
+document.getElementById("return").min = today;
+
 document.getElementById("pickup").addEventListener("change",function(){
-document.getElementById("return").min=this.value;
+document.getElementById("return").min = this.value;
 });
+
+setLanguage(currentLanguage);
+
 </script>
+
 </body>
 </html>
+```
